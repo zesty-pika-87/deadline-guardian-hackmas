@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Fly.io Hack-mas 2026 submission (this project)",
+    "deadline": "2027-01-02T15:59:00+08:00",
+    "reward_usd": 2500.0,
+    "effort_hours": 6.0,
+    "source": "sample",
+    "url": "https://fly.io/hackmas/",
+    "notes": "Public deadline: before midnight PST 1 Jan 2027 = 2 Jan 16:00 WITA; guard target 15:59 WITA"
+  },
+  {
+    "name": "Sample: write bounty report draft",
+    "deadline": "2026-12-31T20:00:00+08:00",
+    "reward_usd": 250.0,
+    "effort_hours": 5.0,
+    "source": "sample",
+    "url": "",
+    "notes": "Fictional sample row"
+  },
+  {
+    "name": "Sample: creator challenge video",
+    "deadline": "2027-01-04T23:59:00+08:00",
+    "reward_usd": 33.0,
+    "effort_hours": 3.0,
+    "source": "sample",
+    "url": "",
+    "notes": "Fictional sample row"
+  }
+]
